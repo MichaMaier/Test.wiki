@@ -31,8 +31,8 @@ Besonderheit:
 
 ***
 
-## Universitätsmedizin Göttingen
-### > Standort des deutschen Zentrums für Herz-und Kreislaufforschung (DZHK)
+# Universitätsmedizin Göttingen
+## > Standort des deutschen Zentrums für Herz-und Kreislaufforschung (DZHK)
 
 
 ***

@@ -1,4 +1,36 @@
-# Vorstellung der Medizinischen Informatik
+# Vorstellung des Instituts für Medizinische Informatik
+
+Allgemein:
+* Wissenschaft zur Bereitstellung von Wissen, Daten und Informationen in der Medizin
+
+Ziel:
+* Verbesserung der Gesundheitsversorgung
+
+
+***
+Forschung von__
+> Methoden für eine verbesserte Zusammenarbeit zwischen Institutionen ``in der Forschung und Versorgung``
+
+> Lösungen für Herausforderungen 
+
+__in der Medizin
+
+Besonderheit:
+
+* Vernetzung mit der ``medizinischen Statistik, Bioinformatik und Rechenzentren der UMG`` für die Unterstützung in der Digitalisierung der Forschung
+
+
+
+            
+
+
+
+
+
+
+
+***
+
 ## Universitätsmedizin Göttingen
 ### > Standort des deutschen Zentrums für Herz-und Kreislaufforschung (DZHK)
 

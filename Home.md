@@ -25,4 +25,4 @@ Aufgaben:
 * Beaufsichtigung der Datenbanken > Biobanken, Pseudonymisierungsdienst etc.
 * Überprüfung der Qualität der Daten
 * Herausgabe der Daten für Forscher durch die Transferstelle
-> freigegeben durch das ``Use and Access Kommittee''
+``freigegeben durch das Use and Access Kommittee``

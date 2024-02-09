@@ -46,24 +46,3 @@ Das Medizinproduktegesetz (MPG) regelt das ordnungsgemäße Inverkehrbringen von
 >Randomisiert bedeutet in einer Studie, dass die Teilnehmer in Behandlungsgruppen „zufällig“ eingeteilt werden sollten. Es ist von Bedeutung, um Ungenauigkeiten wie bei den Studienärzten zu vermeiden. Es besteht die Möglichkeit, dass man unbewusst gesündere Patienten der neuen Behandlung zuweisen und kränkere Patienten der alten Behandlung zuweisen kann. 
 
 ***
-
-
-
-
-
-
-
-
-
-
-Datenhaltung: 
-
-Erstellung von Dokumenten für klinische Studien
-
-secutrial:
-
-format reader: hier werden die Dokumente für die Patienten, Probanden und Studiensekretäre erstellt
-Data capture: hier können die Daten von zum Beispiel vom Patienten (Wohlbefinden) oder von Projekten (Studien, Pseudonymisierung etc.) eingetragen werden
-admin tool: hier wird alles administriert: Administration von Zugängen für Patienten oder oder (wer kann welche Papiere einsehen 
-
-

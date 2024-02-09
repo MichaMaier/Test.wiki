@@ -19,11 +19,15 @@
 
 2. Automatisierung und Digitalisierung
 * Programmierung von Algorithmen durch künstliche Intelligenz 
-* Ziel: 
+* Ziel: Vereinfachung der Erkennung von Krankheiten 
+* Vorteil: kein mühsames Analysieren der Veränderungen des EKGs bei Krankheiten (Bsp.: Herzinfarkt)
+ 
 
-Programmierung von Algorithmen für Automatisierung und Digitalisierung durch Künstliche Intelligenz von Erkennung von Krankheiten
--Vorteil: kein mühsames Ausmessen von Amplituden und Zeitabschnitten mehr nötig.
+3. Teilnahme an Konferenzen + Notwendigkeit von Programmierung für Webseiten 
+* Ziel: Anmeldung von Wissenschaftlern an eigenen Konferenzen, Präsentationen und Vorträge über Forschung (ge)halten (bekommen)
+* Vorteil: Vernetzung mit anderen Wissenschaftlern 
 
-Programmierung von Webseiten für die Anmeldung von Wissenschaftlern  an eigenen und anderen Konferenzen
+4. Auseinandersetzung mit Geräten von Herstellern (enthalten Konsumentendaten) 
+* Ziel: Herankommen an diese Daten 
+* Vorteil: Informationen über Datenschutz erhalten (Wo landen diese Daten?/ Was wird mit ihnen gemacht? 
 
-Konferenzen (europaweit): Vorträge über eigene Forschung, Vernetzung mit anderen Wissenschaftlern und Poster-Präsentationen

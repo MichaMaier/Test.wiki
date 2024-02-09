@@ -1,31 +1,50 @@
+# Klinische  Entscheidungsunterstützung mittels KI
 
-Aufgabe: mithilfe von künstlicher Intelligenz Vorhersagen über Krankheiten und damit verbundene Behandlungen treffen 
+## Aufgabe
 
-Ziel: explained AI: Programme sollen Begründungen für die Vorhersagen finden und nicht nur die Vorhersage nennen (wieso diese Diagnose und nicht eine andere?
+* Vorhersagen über Krankheiten und schlussendliche Behandlungen mithilfe von künstlicher Intelligenz treffen nachdem man diese Daten aufbereitet hat 
 
-machine learning (ML): Programmierung von Algorithmen für die Vorhersage  
-deep learning (DL): neuronales Netz: Eingabe von Variablen im input (Beispiel Blutdruckwerte, Blutzuckerspiegel) 
-Berechnungen im hidden layer und Erlernen von komplexen Mustern und Zusammenhängen + Weiterleitung an output 
-im Output nehmen Neuronen die Reize aus dem hidden Layer auf und geben die verarbeitete Information aus
+## Hilfsmittel
 
--> stätige Verbesserungen der Wahrscheinlichkeit und Genauigkeit der Vorhersagen nötig 
+> Arten von künstlicher Intelligenz:
+
+1. Machine Learning (ML): Programmierung von Algorithmen für die Vorhersage 
+2. Deep Learning (DL):
+> neuronales Netz
+* Eingabe von Variablen im `Input` (Beispiel Blutdruckwerte, Blutzuckerspiegel)
+* Berechnungen im `Hidden Layer `und Erlernen von komplexen Mustern und Zusammenhängen + Weiterleitung an `Output`
+* `Output`: Aufnahme der Reize vom `Hidden Layer` mithilfe von Neuronen + Ausgabe der verarbeiteten Information
+
+
+
+## Ziele 
+* `Explained AI`
+> nicht nur Herausgabe der Vorhersage, sondern auch Begründung dafür (Wieso ist es diese Diagnose und keine andere?)
+
+* `Transfer AI`
+> zuvor angewendete Methoden/Vorhersagen an Tieren 
+
+
+* stätige Verbesserungen der Wahrscheinlichkeit und Genauigkeit der Vorhersagen 
 
 transfer AI: Vorhersagen und Methoden für/an Tiere zum Beispiel an Mäusen wird auf Menschen übertragen 
 Grund: Versuche an Menschen nicht gerne gesehen 
 
-Jacqueline Metsch: Data Analyst 
+## Mitarbeiter 
+> Jacqueline Metsch: Data Analyst 
 
-Allgemeine Hochschulreife (Abitur):
+* Allgemeine Hochschulreife (Abitur):
 
-Bachelor in Mathematik 
-Master in datascience 
+* Bachelor in Mathematik 
+* Master in Data Science 
 
 
-Außerdem: 
+## Sonstige Aufgaben
 
-Schreiben von Papieren über diese Programme/ Methoden mit Einleitung/Hauptteil/Schluss an andere Wissenschaftlicher
-Inhalt: -> was, wie gemacht? wieso diese Methode besser als andere?
 
-Einwilligung von Wissenschaftlern bedeutet Methode sinnvoll, richtig etc.
-Aufgabe auch andere Methoden zu kommentieren 
+1. Schreiben von Zeitschriften und Papieren an andere Wissenschaftler über geschriebene Programme und entworfene Methoden zur Vorhersage  
+* Inhalt: Einleitung/ Hauptteil/ Schluss (Was und wie wurde es gemacht?/ Wieso ist diese Methode besser als andere Methoden?)
+* Accepted: Das Journal kann durch andere Wissenschaftler akzeptiert werden -> Methode sinnvoll und richtig
+
+2. Verpflichtung wiederum auch Methoden von anderen Wissenschaftlern zu kommentieren 
 

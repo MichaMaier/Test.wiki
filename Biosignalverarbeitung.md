@@ -17,7 +17,9 @@
 ![image](https://github.com/MichaMaier/Test/assets/159030443/9d123360-335d-43d2-824a-2f8a7a82bc0b)
 
 
-2. Automatisierung und Digitalisierung 
+2. Automatisierung und Digitalisierung
+* Programmierung von Algorithmen durch künstliche Intelligenz 
+* Ziel: 
 
 Programmierung von Algorithmen für Automatisierung und Digitalisierung durch Künstliche Intelligenz von Erkennung von Krankheiten
 -Vorteil: kein mühsames Ausmessen von Amplituden und Zeitabschnitten mehr nötig.

@@ -22,13 +22,11 @@
 > nicht nur Herausgabe der Vorhersage, sondern auch Begründung dafür (Wieso ist es diese Diagnose und keine andere?)
 
 * `Transfer AI`
-> zuvor angewendete Methoden/Vorhersagen an Tieren 
+> zuvor angewendete Methoden/ Vorhersagen an Tieren (Bsp.: Mäuse) werden auf Menschen übertragen 
 
+> Grund: Versuche an Menschen nicht gerne gesehen 
 
 * stätige Verbesserungen der Wahrscheinlichkeit und Genauigkeit der Vorhersagen 
-
-transfer AI: Vorhersagen und Methoden für/an Tiere zum Beispiel an Mäusen wird auf Menschen übertragen 
-Grund: Versuche an Menschen nicht gerne gesehen 
 
 ## Mitarbeiter 
 > Jacqueline Metsch: Data Analyst 

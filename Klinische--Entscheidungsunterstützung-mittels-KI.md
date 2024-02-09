@@ -1,3 +1,4 @@
+
 Aufgabe: mithilfe von künstlicher Intelligenz Vorhersagen über Krankheiten und damit verbundene Behandlungen treffen 
 
 Ziel: explained AI: Programme sollen Begründungen für die Vorhersagen finden und nicht nur die Vorhersage nennen (wieso diese Diagnose und nicht eine andere?

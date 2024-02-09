@@ -29,5 +29,5 @@
 
 4. Auseinandersetzung mit Geräten von Herstellern (enthalten Konsumentendaten) 
 * Ziel: Herankommen an diese Daten 
-* Vorteil: Informationen über Datenschutz erhalten (Wo landen diese Daten?/ Was wird mit ihnen gemacht? 
+* Vorteil: Informationen über Datenschutz erhalten (Wo landen diese Daten?/ Was wird mit ihnen gemacht?)
 

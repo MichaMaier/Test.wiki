@@ -3,6 +3,7 @@
 - MeDIC aus Initiative für Medizinische Informatik (insgesamt 32 Universitätskliniken und allgemein Fachärzte und Hausarztpraxen)
 - besitzt Datenbanken aus Routineversorgungen
 -> Unterteilung in IDAT/MDAT 
+
 IDAT = Identitätsdaten: Beispiel: Klaus Meyer 03.12.2003 männlich
 MDAT = medizinische Daten:
 

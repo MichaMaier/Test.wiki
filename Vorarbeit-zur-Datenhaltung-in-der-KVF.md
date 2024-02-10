@@ -9,7 +9,7 @@
 
 ## Was ist MDR/MPG? (Medizinproduktrecht-Durchführungsgesetz, Medizinproduktegesetz)
 
-Die Medical Device Regulation (MDR) ist eine EU-Verordnung, die Hersteller, die Medizinprodukte in der EU verkaufen möchten, befolgen müssen.
+> Die Medical Device Regulation (MDR) ist eine EU-Verordnung, die Hersteller, die Medizinprodukte in der EU verkaufen möchten, befolgen müssen.
 Das Medizinproduktegesetz (MPG) regelt das ordnungsgemäße Inverkehrbringen von Medizinprodukten und überwacht die Standards dieser. 
 
 ***

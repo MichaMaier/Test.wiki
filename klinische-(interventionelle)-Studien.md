@@ -3,7 +3,7 @@
 ## Ablauf
 ### 1. Durchführung einer Behandlung ``Intervention`` an der Interventionsgruppe (Gruppe mit Behandlung)
 ### 2. Effekt der Intervention wird nach einem Zeitintervall untersucht 
-### 3. Vergleich des Effektes zwischen Interventions- und Kontrollgruppe (Gruppe ohne Behandlung
+### 3. Vergleich des Effektes zwischen Interventions- und Kontrollgruppe (Gruppe ohne Behandlung)
 
 ***
 
@@ -19,6 +19,9 @@
 
 ``Nur Daten zur Erreichung der definierten Zwecke dürfen gespeichert werden.``
 
+***
+
+
 ## Studienprotokoll
 1. primärer Endpunkt
 * Festlegung von Hauptzielen für die Erreichung 
@@ -26,15 +29,30 @@
 * 
 
 
+***
+
+Wer finanziert klinische Studien?
+* verschiedene Organisationen und Einrichtungen:
+1. Forschungsstiftungen `widmen sich der medizinischen Forschung`
+2. Pharmaunternehmen `entwickeln neue Medikamente`
+3. Regierungsbehörden (Bsp.: Bundesministerium für Bildung und Forschung) `Studien von öffentlichem Interesse oder für seltene Krankheiten`
+4. Akademische Institution 
+***
 
 
+Wer ist im Vorfeld beteiligt?
 
 
+***
+
+Was spielt ein Rolle? (BFARM)
 
 
+***
+
+Wie erreicht man eine Formalisierung?
 
 
+***
 
-
-
-
+U

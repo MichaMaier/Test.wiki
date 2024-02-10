@@ -26,12 +26,15 @@
 1. primärer Endpunkt
 * Festlegung von Hauptzielen für die Erreichung 
 2. sekundärer Endpunkt
-* 
+* zusätzliches Ergebnis/ Ziel, welches gemessen und bewertet wird (Bsp.: zusätzliche Maße)
+-> Ziel: 
+2.1 liefern zusätzliche Informationen über die Auswirkungen der Intervention
+2.2 dienen zur Bestätigung und Unterstützung der Ergebnisse des primären Endpunkts
 
 
 ***
 
-Wer finanziert klinische Studien?
+### Wer finanziert klinische Studien?
 * verschiedene Organisationen und Einrichtungen:
 1. Forschungsstiftungen `widmen sich der medizinischen Forschung`
 2. Pharmaunternehmen `entwickeln neue Medikamente`
@@ -40,7 +43,7 @@ Wer finanziert klinische Studien?
 ***
 
 
-Wer ist im Vorfeld beteiligt?
+### Wer ist im Vorfeld beteiligt?
 * verschieden Akteure und Institutionen 
 1. Forschungsteams und Prüfer `Planung, Entwerfung und Durchführung durch Ärzte und Wissenschaftler`
 2. Finanzierende Organisationen `Regierungsbehörden, Pharmaunternehmen etc.`
@@ -49,7 +52,7 @@ Wer ist im Vorfeld beteiligt?
 5. Patientenvertreter `Sicherstellung der Bedürfnisse und Perspektiven der Teilnehmer`
 ***
 
-Was spielt ein Rolle? (BfArM, Bundesinstitut für Arzneimittel und Medizinprodukte)
+### Was spielt ein Rolle? (BfArM, Bundesinstitut für Arzneimittel und Medizinprodukte)
 
 1. Zulassung von klinischen Prüfpräparaten `Prüfung der Sicherheit, Qualität und Wirksamkeit der Präparate durch BfArM`
 2. Überwachung von klinischen Studien `BfArM überwacht die rechtlichen und ethischen Standards`
@@ -62,7 +65,7 @@ Was spielt ein Rolle? (BfArM, Bundesinstitut für Arzneimittel und Medizinproduk
 
 ***
 
-Wie erreicht man eine Formalisierung?
+### Wie erreicht man eine Formalisierung?
 
 1. Studienplanung `Forschungsziel, Forschungsgruppe? etc.`
 2. Genehmigung und Ethikprüfung `Prüfung und Genehmigung der Studienunterlagen `

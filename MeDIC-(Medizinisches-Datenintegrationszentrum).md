@@ -21,4 +21,4 @@ MDAT = medizinische Daten:
 
 > Besitzen nur wenige Patienten die angeforderten Datenmengen der Forscher, so werden sie nur vom FDPG (gesammelte Daten aus den Universitätskliniken) herausgegeben.
 
-> Grund: Bei speziellen Krankheitsbildern ist es einfacher den Patienten mithilfe der Daten zu identifizieren. 
+> Grund: Bei speziellen Krankheitsbildern ist es einfacher den Patienten mithilfe der Daten zu identifizieren. (Konsequenz: Datenschutz vernachlässigt!)

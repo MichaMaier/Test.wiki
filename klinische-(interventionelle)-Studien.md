@@ -46,7 +46,8 @@ Wer ist im Vorfeld beteiligt?
 2. Finanzierende Organisationen `Regierungsbehörden, Pharmaunternehmen etc.`
 3. Ethikkommissionen und institutionelle Überprüfungsgremien (IRBs) `Überprüfung von Studienplan und Sicherstellung von Sicherheit und Wohlergehen der Teilnehmer`
 4. Regulatorische Behörden (Bsp.: European Medicines Agency) `Sicherstellung von rechtlichen und ethischen Standards durch staatliche Behörden`
-5. Patientenvertreter `Sicherstellung der Bedürfnisse und Perspektiven der Teilnehmer`***
+5. Patientenvertreter `Sicherstellung der Bedürfnisse und Perspektiven der Teilnehmer`
+***
 
 Was spielt ein Rolle? (BfArM, Bundesinstitut für Arzneimittel und Medizinprodukte)
 

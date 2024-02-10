@@ -55,7 +55,7 @@
 5. Patientenvertreter `Sicherstellung der Bedürfnisse und Perspektiven der Teilnehmer`
 ***
 
-### Was spielt ein Rolle? (BfArM, Bundesinstitut für Arzneimittel und Medizinprodukte)
+### Was spielt eine Rolle? (BfArM, Bundesinstitut für Arzneimittel und Medizinprodukte)
 
 1. Zulassung von klinischen Prüfpräparaten `Prüfung der Sicherheit, Qualität und Wirksamkeit der Präparate durch BfArM`
 2. Überwachung von klinischen Studien `BfArM überwacht die rechtlichen und ethischen Standards`

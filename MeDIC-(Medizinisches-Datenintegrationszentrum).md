@@ -11,8 +11,10 @@ MDAT = medizinische Daten:
 ## Dienstleistung
 
 > Forscher (intern/extern): Forderung von Laborwerten von Patienten mit bestimmten Krankheiten (Bsp.: Bluthochdruck) an Transferstelle 
--> Transferstelle schickt die Anforderung an das ``Use and Access Committee``
--> Entscheidung über Bereitstellung (Ja oder Nein?)
+
+> -> Transferstelle schickt die Anforderung an das ``Use and Access Committee``
+
+> -> Entscheidung über Bereitstellung (Ja oder Nein?)
 
 
 ### Spezialfall

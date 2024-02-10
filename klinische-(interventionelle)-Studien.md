@@ -29,7 +29,9 @@
 * zusätzliches Ergebnis/ Ziel, welches gemessen und bewertet wird (Bsp.: zusätzliche Maße)
 
 -> Ziel: 
+
 2.1 liefern zusätzliche Informationen über die Auswirkungen der Intervention
+
 2.2 dienen zur Bestätigung und Unterstützung der Ergebnisse des primären Endpunkts
 
 

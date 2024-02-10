@@ -17,6 +17,6 @@ MDAT = medizinische Daten:
 
 ### Spezialfall
 
-Besitzen nur wenige Patienten die angeforderten Datenmengen der Forscher, so werden sie nur vom FDPG (gesammelte Daten aus den Universitätskliniken) herausgegeben.
+> Besitzen nur wenige Patienten die angeforderten Datenmengen der Forscher, so werden sie nur vom FDPG (gesammelte Daten aus den Universitätskliniken) herausgegeben.
 
-Grund: In diesem Fall ist es einfacher den Patienten mithilfe der Daten zu identifizieren. 
+> Grund: In diesem Fall ist es einfacher den Patienten mithilfe der Daten zu identifizieren. 

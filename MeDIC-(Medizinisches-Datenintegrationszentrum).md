@@ -1,7 +1,7 @@
 # MeDIC (Medizinisches Datenintegrationszentrum)
 
 - MeDIC aus Initiative für Medizinische Informatik (insgesamt 32 Universitätskliniken und allgemein Fachärzte und Hausarztpraxen)
-- besitzt Datenbanken mit Daten aus Routineversorgungen, die im MeDIC gesammelt, pseudonymisiert, anonymisiert und interoperable (FHIR) gemacht 
+- besitzt Datenbanken mit Daten aus Routineversorgungen, die im MeDIC gesammelt, pseudonymisiert, anonymisiert und interoperable (FHIR) gemacht werden
 -> Unterteilung in IDAT/MDAT 
 
 IDAT = Identitätsdaten: Beispiel: Klaus Meyer 03.12.2003 männlich
@@ -21,4 +21,4 @@ MDAT = medizinische Daten:
 
 > Besitzen nur wenige Patienten die angeforderten Datenmengen der Forscher, so werden sie nur vom FDPG (gesammelte Daten aus den Universitätskliniken) herausgegeben.
 
-> Grund: In diesem Fall ist es einfacher den Patienten mithilfe der Daten zu identifizieren. 
+> Grund: Bei speziellen Krankheitsbildern ist es einfacher den Patienten mithilfe der Daten zu identifizieren. 

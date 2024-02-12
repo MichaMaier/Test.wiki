@@ -29,7 +29,7 @@
 * stätige Verbesserungen der Wahrscheinlichkeit und Genauigkeit der Vorhersagen 
 
 ## Mitarbeiter 
-> Jacqueline Metsch: Data Analyst 
+> Jacqueline Metsch: Data Analyst
 
 * Allgemeine Hochschulreife (Abitur):
 

@@ -1,0 +1,82 @@
+# Fragestellung im Hauptteil (Schwerpunktthema Digitalisierung)
+
+## Titel
+
+## Technologien im Institut für Medizinische Informatik Göttingen - Entscheidungsunterstützung mittel künstlicher Intelligenz
+
+***
+
+
+### Anforderungsbereich I:
+
+## Welche Konzepte und Computerprogramme werden für die allgemeine Kommunikation und Vorhersage über Krankheiten und Speicherung und Herausgabe aller Daten, im Sinne der Forschung und Versorgung, im Institut verwendet?
+
+Notizen:
+1. Allgemeine Kommunikation
+* GDWG (Gesellschaft für wissenschaftliche Datenverarbeitung mbH Göttingen)
+
+- externer IT-Dienstleister, speziell für Georg-August-Universität und Universitätsmedizin Göttingen 
+
+-> Rocket.Chat (vergleichbar mit WhatsApp)
+
+`Internetrecherche:` Messaging Dienst/ ermöglicht Kommunikation in Gruppen und Individuum und das Verschicken von Dateien
+
+https://www.uni-hildesheim.de/en/rz/rocketchat/#:~:text=chat%20zur%20Verf%C3%BCgung.-,Rocket.,Integration%20verschiedener%20Dienste%20wie%20GitLab.
+
+`Internetrecherche:` Kollaborationsplattform 
+
+https://de.rocket.chat/
+
+`Internetrecherche:` Nachrichten aus anderen Diensten (z.B. Gitlab) können in Rocket.Chat einfach integriert werden 
+
+https://gwdg.de/services/e-mail-collaboration/rocket-chat/
+
+
+
+-> Big Blue Button (Videoconferencing/ im Institut für medizinische Informatik gibt es jeden Tag um 9 Uhr einen ,,Daily''/ Halten von Präsentationen/ Vorstellung der heutigen Pläne, Probleme und Aufgaben der einzelnen Mitarbeiter zu Beginn in Kleingruppen, später in der großen Runde)
+
+`Internetrecherche:` maximal 200 Teilnehmer/ Aufsetzung von GWDG zusammen mit dem eLearning Team der UMG als Reaktion auf die Corona-Pandemie / einfache Nutzung, da keine weiteren Installationen notwendig sind/ hohe Sicherheit bei Datenschutz 
+
+https://docs.gwdg.de/doku.php?id=de:services:mobile_working:videoconferencing_tools:start
+ 
+
+-> GitHub/ Gitlab (Erstellung von Projekten/ issues)
+
+`Wissen-Datenherausgabe:` 
+
+- Zusammenstellung der Anforderungen des Antragstellers aus dem Antrag in einem Issue + Dokumentation von erledigten Aufgaben (Bsp.: Antragstellung an Kliniken für spezielle Bioproben), geschriebenen E-Mails und anstehenden Konferenzen 
+
+
+`Internetrecherche:` Dateien können in Gitlab verwaltet verwenden...
+
+https://docs.gwdg.de/doku.php?id=de:services:email_collaboration:gitlab:start#:~:text=Git%20ist%20eine%20Software%20zur,Repositories%20einfach%20verwaltet%20werden%20k%C3%B6nnen. 
+
+...Versionsverwaltung (Änderungen an Daten, Dokumenten etc. werden dokumentiert)
+
+https://www.computerweekly.com/de/definition/Versionierung-Versionsverwaltung
+
+
+
+
+
+2. Vorhersage über Krankheiten
+
+-> Biosignalverarbeitung 
+
+-> Klinische Entscheidungsunterstützung mittels künstlicher Intelligenz
+
+3. Speicherung und Herausgabe der Daten 
+
+-> MeDIC (Medizinisches Datenintegrationszentrum)
+
+- 
+
+-> Datenhaltung
+
+***
+
+
+### Anforderungsbereich II/III:
+
+## Welche Chancen und Herausforderungen bringt die Digitalisierung der medizinischen Informatik mit sich, insbesondere in Bezug auf Ethik, Datenschutz und Sicherheit?
+

@@ -63,6 +63,8 @@ https://www.computerweekly.com/de/definition/Versionierung-Versionsverwaltung
 
 -> Biosignalverarbeitung 
 
+* 
+
 -> Klinische Entscheidungsunterstützung mittels künstlicher Intelligenz
 
 3. Speicherung und Herausgabe der Daten 

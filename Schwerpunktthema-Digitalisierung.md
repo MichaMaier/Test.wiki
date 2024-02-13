@@ -70,8 +70,8 @@ https://www.computerweekly.com/de/definition/Versionierung-Versionsverwaltung
 3. Speicherung und Herausgabe der Daten 
 
 -> MeDIC (Medizinisches Datenintegrationszentrum)
+* 
 
-- 
 
 -> Datenhaltung
 

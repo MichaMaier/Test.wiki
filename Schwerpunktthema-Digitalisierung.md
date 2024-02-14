@@ -82,3 +82,6 @@ https://www.computerweekly.com/de/definition/Versionierung-Versionsverwaltung
 
 ## Welche Chancen und Herausforderungen bringt die Digitalisierung der medizinischen Informatik mit sich, insbesondere in Bezug auf Ethik, Datenschutz und Sicherheit?
 
+git repository: Verzeichnis Datenbereich, wo Projekte zusammengefasst sind (Methode, für das Management von Zusammenarbeit) 
+Merge-Requests: Übersicht von Administrator (Ist diese Änderung sinnvoll? keine Störungen) -> Administrator merged (schweißt zusammen) mit Projekt 
+

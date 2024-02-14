@@ -28,6 +28,6 @@
 * Vorteil: Vernetzung mit anderen Wissenschaftlern 
 
 4. Auseinandersetzung mit Geräten von Herstellern (enthalten Konsumentendaten) 
-* Ziel: Herankommen an diese Daten 
+* Ziel: Herankommen an diese Daten, da nicht opensource 
 * Vorteil: Informationen über Datenschutz erhalten (Wo landen diese Daten?/ Was wird mit ihnen gemacht?)
 

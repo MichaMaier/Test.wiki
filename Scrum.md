@@ -29,4 +29,19 @@ https://t2informatik.de/wissen-kompakt/inkrement/#:~:text=Der%20Begriff%20%E2%80
 
 ### Developer (Besitz von vielen Fähigkeiten) 
 
-* 
+Aufgaben/ Verantwortungen 
+
+* Planung/ Anpassung des `Sprint Backlogs`
+* Einhaltung der `Definition of Done`
+* Bereithaltung als Experte 
+
+### Product Owner (Verantwortung für Maximalprinzip des Produkts)
+
+Aufgaben/ Verantwortungen 
+
+* `Product-Backlog-Management` -> Verantwortung für Planung, Entwicklung, Sichtbarkeit, Verständlichkeit und Kommunikation des PB (Möglichkeit der Veränderung nur über PO 
+
+### Scrum Master (Verantwortung für Einführung eines Scrum-Guides)
+
+*
+

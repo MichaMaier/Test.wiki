@@ -73,9 +73,9 @@
 1. Studienplanung `Forschungsziel, Forschungsgruppe? etc.`
 2. Genehmigung und Ethikprüfung `Prüfung und Genehmigung der Studienunterlagen `
 3. Rekrutierung von Teilnehmern `Identifikation und Einladung von geeignete Patienten und Probanden`
-4. Durchführung der Studie `Sammeln von Daten (Bsp.: Beobachtung von Symptomen, Überwachung der Teilnehmer`
-5. Datenanalyse und -interpretation `Analyse der Daten (Bsp.: Vergleiche der Behandlungsgruppen`
-6. Berichterstattung und Veröffentlichung `Veröffentlichung der Studie in wissenschaftlichen Zeitschriften und dient zur Weiterentwicklung und Informierung der medizinischen Gemeinschaft `
+4. Durchführung der Studie `Sammeln von Daten (Bsp.: Beobachtung von Symptomen, Überwachung der Teilnehmer`)
+5. Datenanalyse und -interpretation `Analyse der Daten (Bsp.: Vergleiche der Behandlungsgruppen`)
+6. Berichterstattung und Veröffentlichung `Veröffentlichung der Studie in wissenschaftlichen Zeitschriften -> dient zur Weiterentwicklung und Informierung der medizinischen Gemeinschaft `
 
 ***
 

@@ -56,7 +56,7 @@ Forschung (südlicher Teil): Arbeiten an wissenschaftlichen Erkenntnissen
 
 Tele-Lift: ,,Aufzug'' für das Verschicken von Dokumenten (Akten und Briefe etc.). Blutproben aus dem UMG-Labor und Waren im ganzen UBFT
 
-> Ein Helikopter ist tagsüber bei Notfällen-Einsätzen einsatzbereit. 
+> Ein Helikopter ist tagsüber bei Notfall-Einsätzen einsatzbereit. 
 
 ### Dach:
 

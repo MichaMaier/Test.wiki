@@ -55,6 +55,8 @@ https://docs.gwdg.de/doku.php?id=de:services:email_collaboration:gitlab:start#:~
 
 https://www.computerweekly.com/de/definition/Versionierung-Versionsverwaltung
 
+`Internetrecherche`: Git Repositories (Methode: Zusammenfassung der Projekte in Zusammenarbeit) können dort verwaltet werden/ Dienst für Bug-Tracking (Fehlerbehebung) und allgemeines Management/ Merge Requests: Möglichkeit der Überprüfung und Analyse von Änderungen von Personen für die anschließende Aufnahme in das Projekt 
+
 
 
 

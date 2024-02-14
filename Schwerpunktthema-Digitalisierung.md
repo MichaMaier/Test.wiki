@@ -82,6 +82,12 @@ https://www.computerweekly.com/de/definition/Versionierung-Versionsverwaltung
 
 `Internetrecherche:` Erklärung der Studiensoftware: bietet eine optimale Datenerfassung für das jeweilige Vorhaben/ Erfassung von studienbezogenen Daten/  Nutzung elektronischer -anstatt papierbasierter Fragebögen  
 
+https://cto.charite.de/leistungen/datenmanagement/secutrial_electronic_data_capture/
+
+`Internetrecherche:` Erklärung von Secutrial II: Anwender können medizinische Daten webbasiert erfassen 
+
+https://www.secutrial.com/wp-content/uploads/2012/09/secutrial_dt_online_v03.pdf
+
 `Internetrecherche:` Nutzen: Unterstützung in Patientenregister, nicht-interventionellen Studien und klinischen Studien 
 
 https://www.secutrial.com/einsatzbereiche/
@@ -90,9 +96,15 @@ https://www.secutrial.com/einsatzbereiche/
 
 https://st99.mi.med.uni-goettingen.de/cgi-bin/WebObjects/setup-DataCapture.woa/1/wo/BM2iJG3QZDnaKmE4f6lvwM_0TU/30.0.1.1.31.PnMenuBar.2.7.31
 
+`Internetrecherche` Nutzen: Export der Studiendaten in verschiedenen Formaten möglich 
+
+https://www.secutrial.com/wp-content/uploads/2012/09/secutrial_dt_online_v03.pdf
+
 Form Builder: In dem `Form Builder ` von Secutrial wird die Hauptarbeit verrichtet. Hier werden die Dokumente und Unterlagen für die Beteiligten an den klinischen -und nicht-interventionellen Studien erstellt. (Bsp.: Probanden, Patienten, Studiensekretäre)
 
-`Internetrecherche: `Umsetzung des 
+`Internetrecherche:` Umsetzung des Studienprotokolls mithilfe des `Form Builder' in Case Report Forms (eCRF)
+
+https://www.secutrial.com/wp-content/uploads/2012/09/secutrial_dt_online_v03.pdf
 
 Data Capture: In dem `Data Capture` von Secutrial können beispielsweise Patientendaten (z.B. Wohlbefinden) oder Projektdaten (z.B. Studien, Pseudonymisierung etc.) eingetragen werden. Die an der Studie beteiligten Daten können im Data Capture eingetragen und gespeichert werden. (Bsp.: Wohlbefinden des Patienten, Informationen über die Studie: Pseudonymisierungsdienst etc.)
 

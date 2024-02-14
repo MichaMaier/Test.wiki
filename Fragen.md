@@ -9,31 +9,34 @@
 
 4. Gibt es Wege für die Weiterqualifizierung? Wie sehen sie aus?
 
-5.  Ist dieser Beruf gesucht?
+5. Welche Qualifikation hast du?
 
-6. Werden dort zukünftig Arbeitsplätze geschaffen oder abgebaut? 
+6. Ist dieser Beruf gesucht?
 
-7. Wird sich der Beruf stark verändern oder verschwinden? 
+7. Werden dort zukünftig Arbeitsplätze geschaffen oder abgebaut? 
 
-8. Ist die Verantwortung in deinem Beruf/allgemein im Institut groß/klein?
+8. Wird sich der Beruf stark verändern oder verschwinden? 
 
-Wie verlaufen typische Arbeitstage? Eher eintönig oder abwechslungsreich?
+9. Ist die Verantwortung in deinem Beruf/allgemein im Institut groß/klein?
 
-Genießt du Anerkennung jeglicher Art?
+10. Wie verlaufen typische Arbeitstage? Eher eintönig oder abwechslungsreich?
 
-Kannst du dich mit deiner Tätigkeit identifizieren oder gibt es eine Form der Abwertung?
+11. Genießt du Anerkennung jeglicher Art?
 
-Sind die Arbeitskräfte eher ,,Einzelkämpfer'' oder ,,Teamplayer''? 
+12. Kannst du dich mit deiner Tätigkeit identifizieren oder gibt es eine Form der Abwertung?
 
-9. Kann man im Institut viel Geld verdienen? Wie sieht es mit dem Gehalt aus?
+13. Sind die Arbeitskräfte eher ,,Einzelkämpfer'' oder ,,Teamplayer''? 
 
-10. Hast du viele Freiheiten beim Ausführen von Aufgaben?
+14. Welche Anforderungen muss du vor allem bewältigen? (Umgang mit Technik, Organisation und Administration?)
 
-11. Stellt die Digitalisierung in dieser Branche bzw. in diesem Unternehmen eher eine Chance oder eher eine Gefahr dar? 
+15. Kann man im Institut viel Geld verdienen? Wie sieht es mit dem Gehalt aus?
 
-12. Auf wessen Initiative (Geschäftsführer, Betriebsrat?) wurde die Digitalisierung von Arbeit vorangetrieben? Welche Gründe werden dabei angeführt?
+16. Hast du viele Freiheiten beim Ausführen von Aufgaben?
+ 
+17. Auf wessen Initiative (Geschäftsführer, Betriebsrat?) wurde die Digitalisierung von Arbeit vorangetrieben? Welche Gründe werden dabei angeführt?
 
-13. Gab es um die Einführung digitaler Formen von Arbeit Konflikte zwischen Gewerkschaften und Arbeitgeberverbänden? 
+18. Gab es um die Einführung digitaler Formen von Arbeit Konflikte zwischen Gewerkschaften und Arbeitgeberverbänden? 
 
 (Gewerkschaften: Zusammenschluss von Arbeitnehmern, Kampf für ihre Interessen und agiert als Vertretung gegenüber Arbeitgebern/Regierungen; Arbeitgeberverbände: Organisation, welche Interessen in Steuern, Arbeitsbedingungen etc. von Unternehmen und Arbeitgebern vertreten)
  
+19. Stellt die Digitalisierung in dieser Branche bzw. in diesem Unternehmen eher eine Chance oder eher eine Gefahr dar? 

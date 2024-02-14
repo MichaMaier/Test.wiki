@@ -17,7 +17,7 @@
 
 (4.) ggf. Antragstellung an Kliniken (Bsp.: Oldenburg, Kiel) mit speziellen Bioproben (+ Dokumentation in Gitlab nötig)
 
-5.  csv-Dateien mit Patientendaten, ggf. Bioproben und Secutrial-Dokumente aus ,,Report'' werden mit cryptshare-Dienst (Programm7 Infrastruktur zur Übersendung von vertraulichen Daten) an Antragsteller verschickt 
+5.  csv-Dateien mit Patientendaten, ggf. Bioproben und Secutrial-Dokumente aus ,,Report'' werden mit cryptshare-Dienst (Programm/ Infrastruktur zur Übersendung von vertraulichen Daten) an Antragsteller verschickt 
 
 ***
 

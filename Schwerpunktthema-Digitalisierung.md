@@ -72,10 +72,25 @@ https://www.computerweekly.com/de/definition/Versionierung-Versionsverwaltung
 3. Speicherung und Herausgabe der Daten 
 
 -> MeDIC (Medizinisches Datenintegrationszentrum)
+
 * 
 
 
 -> Datenhaltung
+
+* Secutrial: Erstellung von Dokumenten/ Infrastruktur zur Dateneingabe/ Administration (Regelung der Zugriffe für Personen) 
+
+`Internetrecherche:` Nutzen: Unterstützung in Patientenregister, nicht-interventionellen Studien und klinischen Studien 
+
+https://www.secutrial.com/einsatzbereiche/
+
+`Internetrecherche:` Nutzen: Eintragen der Daten von neuen Patienten/ 
+
+https://st99.mi.med.uni-goettingen.de/cgi-bin/WebObjects/setup-DataCapture.woa/1/wo/BM2iJG3QZDnaKmE4f6lvwM_0TU/30.0.1.1.31.PnMenuBar.2.7.31
+
+
+
+
 
 ***
 

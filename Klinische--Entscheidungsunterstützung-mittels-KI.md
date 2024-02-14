@@ -2,7 +2,7 @@
 
 ## Aufgabe
 
-* Vorhersagen über Krankheiten und schlussendliche Behandlungen mithilfe von künstlicher Intelligenz treffen nachdem man diese Daten aufbereitet hat 
+* Vorhersagen über Krankheiten und schlussendliche Behandlungen mithilfe von künstlicher Intelligenz treffen, nachdem man diese Daten vorher aufbereitet hat 
 
 ## Hilfsmittel
 

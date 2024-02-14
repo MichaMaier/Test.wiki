@@ -6,7 +6,7 @@
 
 IDAT = Identitätsdaten: Beispiel: Klaus Meyer 03.12.2003 männlich
 
-MDAT = medizinische Daten: 
+MDAT = medizinische Daten aus Routineversorgungen  
 
 ## Dienstleistung
 

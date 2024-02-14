@@ -78,15 +78,27 @@ https://www.computerweekly.com/de/definition/Versionierung-Versionsverwaltung
 
 -> Datenhaltung
 
-* Secutrial: Erstellung von Dokumenten/ Infrastruktur zur Dateneingabe/ Administration (Regelung der Zugriffe für Personen) 
+* Secutrial: Erstellung von Dokumenten/ Infrastruktur zur Dateneingabe/ Administration (Regelung der Zugriffe für Personen)
+
+`Internetrecherche:` Erklärung der Studiensoftware: bietet eine optimale Datenerfassung für das jeweilige Vorhaben/ Erfassung von studienbezogenen Daten/  Nutzung elektronischer -anstatt papierbasierter Fragebögen  
 
 `Internetrecherche:` Nutzen: Unterstützung in Patientenregister, nicht-interventionellen Studien und klinischen Studien 
 
 https://www.secutrial.com/einsatzbereiche/
 
-`Internetrecherche:` Nutzen: Eintragen der Daten von neuen Patienten/ 
+`Internetrecherche:` Nutzen: Eintragen der Daten von neuen Patienten
 
 https://st99.mi.med.uni-goettingen.de/cgi-bin/WebObjects/setup-DataCapture.woa/1/wo/BM2iJG3QZDnaKmE4f6lvwM_0TU/30.0.1.1.31.PnMenuBar.2.7.31
+
+Form Builder: In dem `Form Builder ` von Secutrial wird die Hauptarbeit verrichtet. Hier werden die Dokumente und Unterlagen für die Beteiligten an den klinischen -und nicht-interventionellen Studien erstellt. (Bsp.: Probanden, Patienten, Studiensekretäre)
+
+`Internetrecherche: `Umsetzung des 
+
+Data Capture: In dem `Data Capture` von Secutrial können beispielsweise Patientendaten (z.B. Wohlbefinden) oder Projektdaten (z.B. Studien, Pseudonymisierung etc.) eingetragen werden. Die an der Studie beteiligten Daten können im Data Capture eingetragen und gespeichert werden. (Bsp.: Wohlbefinden des Patienten, Informationen über die Studie: Pseudonymisierungsdienst etc.)
+
+Admin Tool: Außerdem kann alles zur Datenhaltung in der klinischen Studie im Admin Tool administriert werden. Mithilfe diesen Programms können Dokumente für bestimmte Beteiligte der Studie zugänglich gemacht werden, die wiederum von anderen Beteiligten nicht eingesehen werden können.
+
+
 
 
 
@@ -99,6 +111,5 @@ https://st99.mi.med.uni-goettingen.de/cgi-bin/WebObjects/setup-DataCapture.woa/1
 
 ## Welche Chancen und Herausforderungen bringt die Digitalisierung der medizinischen Informatik mit sich, insbesondere in Bezug auf Ethik, Datenschutz und Sicherheit?
 
-git repository: Verzeichnis Datenbereich, wo Projekte zusammengefasst sind (Methode, für das Management von Zusammenarbeit) 
-Merge-Requests: Übersicht von Administrator (Ist diese Änderung sinnvoll? keine Störungen) -> Administrator merged (schweißt zusammen) mit Projekt 
+
 

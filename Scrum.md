@@ -1,4 +1,4 @@
-# Scrum 
+# Scrum (Gitlab) 
 
 ## Definition
 
@@ -41,7 +41,30 @@ Aufgaben/ Verantwortungen
 
 * `Product-Backlog-Management` -> Verantwortung für Planung, Entwicklung, Sichtbarkeit, Verständlichkeit und Kommunikation des PB (Möglichkeit der Veränderung nur über PO 
 
-### Scrum Master (Verantwortung für Einführung eines Scrum-Guides)
+### Scrum Master (Verantwortung für Einführung von Scrum) 
 
-*
+* ergebnisverantwortlich für die Effektivität des Scrum-Teams 
+
+***
+
+## Scrum Events 
+
+* Inspektion des Arbeitsergebnisses 
+* Minimierung von weiteren Meetings und Komplexität, da Uhrzeit und Ort festgelegt ist 
+
+
+
+
+
+
+### Sprint 
+
+* Fertigstellung von Arbeiten in einer bestimmten Länge (2 Wochen, aufeinanderfolgend)
+* Notwendigkeit von gleicher Qualität und Verfeinerung jederzeit
+* Möglichkeit des Abbruchs mit Erlaubnis des `Product Owner`
+
+### Planning 
+
+* innerhalb von maximal 8 Stunden stellt das Scrum-Team den Sprint-Backlog zusammen
+* Aufgabe des `Product Owner:` Vorbereitung der Teilnehmer auf den Sprint 
 

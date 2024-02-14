@@ -19,4 +19,6 @@ https://bsh-ag.de/it-wissensdatenbank/framework/#:~:text=Frameworks%20umfassen%2
 
 https://t2informatik.de/wissen-kompakt/inkrement/#:~:text=Der%20Begriff%20%E2%80%9CInkrement%E2%80%9D%20stammt%20aus,oder%20die%20Anzahl%20der%20Funktionen. 
 
+*Selbstkoordination und Teamgefühl 
+
 

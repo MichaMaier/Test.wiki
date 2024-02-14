@@ -17,6 +17,14 @@
 
 8. Ist die Verantwortung in deinem Beruf/allgemein im Institut groß/klein?
 
+Wie verlaufen typische Arbeitstage? Eher eintönig oder abwechslungsreich?
+
+Genießt du Anerkennung jeglicher Art?
+
+Kannst du dich mit deiner Tätigkeit identifizieren oder gibt es eine Form der Abwertung?
+
+Sind die Arbeitskräfte eher ,,Einzelkämpfer'' oder ,,Teamplayer''? 
+
 9. Kann man im Institut viel Geld verdienen? Wie sieht es mit dem Gehalt aus?
 
 10. Hast du viele Freiheiten beim Ausführen von Aufgaben?

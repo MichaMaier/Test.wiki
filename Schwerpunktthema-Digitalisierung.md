@@ -106,9 +106,9 @@ Form Builder: In dem `Form Builder ` von Secutrial wird die Hauptarbeit verricht
 
 https://www.secutrial.com/wp-content/uploads/2012/09/secutrial_dt_online_v03.pdf
 
-Data Capture: In dem `Data Capture` von Secutrial können beispielsweise Patientendaten (z.B. Wohlbefinden) oder Projektdaten (z.B. Studien, Pseudonymisierung etc.) eingetragen werden. Die an der Studie beteiligten Daten können im Data Capture eingetragen und gespeichert werden. (Bsp.: Wohlbefinden des Patienten, Informationen über die Studie: Pseudonymisierungsdienst etc.)
+> `Data Capture:` In dem `Data Capture` von Secutrial können die erhobenen Daten aus klinischen Studien in den Dokumenten eingetragen werden. Dies kann von Patientendaten zum Wohlbefinden bis zu den Pseudonymisierungsdienst von klinischen Studien (allg. Informationen-Studie) reichen. 
 
-Admin Tool: Außerdem kann alles zur Datenhaltung in der klinischen Studie im Admin Tool administriert werden. Mithilfe diesen Programms können Dokumente für bestimmte Beteiligte der Studie zugänglich gemacht werden, die wiederum von anderen Beteiligten nicht eingesehen werden können.
+> `Admin Tool:` In dem `Admin Tool` von Secutrial können die klinischen Studien administriert, genauer gesagt können Zugänge zu Dokumenten ermöglicht werden. Dabei kann der Zugang bestimmten Personen gewährt oder verwehrt werden. 
 
 
 

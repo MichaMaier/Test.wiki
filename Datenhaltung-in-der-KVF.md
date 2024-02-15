@@ -22,6 +22,4 @@ Für die Arbeit wird hauptsächlich das Programm Secutrial verwendet.
 
 > `Data Capture:` In dem `Data Capture` von Secutrial können die erhobenen Daten aus klinischen Studien in den Dokumenten eingetragen werden. Dies kann von Patientendaten zum Wohlbefinden bis zu den Pseudonymisierungsdienst von klinischen Studien (allg. Informationen-Studie) reichen. 
 
-> `Admin Tool:`
-
-In dem `Admin Tool` von Secutrial können die klinischen Studien administriert, genauer gesagt können Zugänge zu Dokumenten ermöglicht werden. Dabei kann der Zugang bestimmten Personen gewährt oder verwehrt werden. 
+> `Admin Tool:` In dem `Admin Tool` von Secutrial können die klinischen Studien administriert, genauer gesagt können Zugänge zu Dokumenten ermöglicht werden. Dabei kann der Zugang bestimmten Personen gewährt oder verwehrt werden. 

@@ -69,11 +69,46 @@ https://www.computerweekly.com/de/definition/Versionierung-Versionsverwaltung
 
 -> Klinische Entscheidungsunterstützung mittels künstlicher Intelligenz
 
+* 
+
 3. Speicherung und Herausgabe der Daten 
 
 -> MeDIC (Medizinisches Datenintegrationszentrum)
 
 * 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 -> Datenhaltung
@@ -122,6 +157,25 @@ https://www.secutrial.com/wp-content/uploads/2012/09/secutrial_dt_online_v03.pdf
 ### Anforderungsbereich II/III:
 
 ## Welche Chancen und Herausforderungen bringt die Digitalisierung der medizinischen Informatik mit sich, insbesondere in Bezug auf Ethik, Datenschutz und Sicherheit?
+
+Ideen:
+
+Chancen:
+
+- verbesserte Patientenversorgung 
+- personalisierte Medizin (Behandlungen können abhängig von Genetik etc. gemacht werden)
+
+Herausforderungen:
+
+- Datenschutz
+- Ethik 
+- Sicherheit 
+
+
+
+
+
+
 
 
 

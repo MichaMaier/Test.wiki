@@ -11,7 +11,9 @@
 
 Mitarbeiter des Instituts für Medizin Informatik können jedes Jahr eine Woche Bildungsurlaub beantragen. 
 
-`Internetrecherche:` In dieser Zeit besucht man anerkannte Veranstaltungen für die berufliche Weiterbildung. Außerdem bietet die Universitätsmedizin Göttingen bestimmte Fortbildungen (z.B. Fortbildung in Beratung oder Sprache) an, welche man in Anspruch nehmen kann.  
+`Internetrecherche:` In dieser Zeit besucht man anerkannte Veranstaltungen für die berufliche Weiterbildung. 
+
+Außerdem bietet die Universitätsmedizin Göttingen bestimmte Fortbildungen (z.B. Fortbildung in Beratung oder Sprache) an, welche man in Anspruch nehmen kann.  
 
 5. Welche Qualifikation hast du?
 

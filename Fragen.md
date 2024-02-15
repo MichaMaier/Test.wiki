@@ -1,14 +1,14 @@
 # Fragen
 
-1. Zu welcher Branche bzw. zu welchem Wirtschaftszweig gehört der Betrieb?
+### 1. Zu welcher Branche bzw. zu welchem Wirtschaftszweig gehört der Betrieb?
 
 Medizinische Versorgung (Medizin)
 
-2. Ist der Betrieb bedeutsam für die regionale Wirtschaftsstruktur? Wenn ja, wieso genau? 
+### 2. Ist der Betrieb bedeutsam für die regionale Wirtschaftsstruktur? Wenn ja, wieso genau? 
 
 Schnittstelle zwischen Forschung und Versorgung (kritis -> kritische Infrastruktur, da besonders schützenswert 
 
-3. Werden die Dienstleistungen national oder international angeboten
+### 3. Werden die Dienstleistungen national oder international angeboten
 
 auch internationale Kooperationen (EU-Datenschutzrichtlinie, alles relativ gleich, eher europaweit 
 
@@ -18,7 +18,7 @@ in suptiler Art gegeneinander gearbeitet, Machtkampf (Fördergelder) , Interesse
 
 -> Harvard medical school (zucker?)
 
-4. Gibt es Wege für die Weiterqualifizierung? Wie sehen sie aus?
+### 4. Gibt es Wege für die Weiterqualifizierung? Wie sehen sie aus?
 
 Mitarbeiter des Instituts für Medizin Informatik können jedes Jahr eine Woche Bildungsurlaub beantragen. 
 
@@ -27,71 +27,71 @@ Mitarbeiter des Instituts für Medizin Informatik können jedes Jahr eine Woche 
 Außerdem bietet die Universitätsmedizin Göttingen bestimmte Fortbildungen (z.B. Fortbildung in Beratung oder Sprache) an, welche man in Anspruch nehmen kann.  
 
 
-***
 
 
-5. Welche Qualifikation hast du?
+
+### 5. Welche Qualifikation hast du?
 
 - Abitur
 - Studium Physik (Master)
 - Doktor (Promotion) 
 
-6. Ist dieser Beruf gesucht?
+### 6. Ist dieser Beruf gesucht?
 
 - suchen nach Mitarbeitern, Drittmittelförderung?!(BMBF, Institut macht Antrag für Förderungen)
 
-7. Werden dort zukünftig Arbeitsplätze geschaffen oder abgebaut? 
+### 7. Werden dort zukünftig Arbeitsplätze geschaffen oder abgebaut? 
 
 - geschaffen, keine Vertrautheit mit digitalen Prozessen, nichtsdestotrotz abgebaut, da Bereich zusammengefasst werden, Fachkräftemangel in Klinikum wird gebremst, zielgruppengenauer -> Ziel: 
 
-8. Wird sich der Beruf stark verändern oder verschwinden? 
+### 8. Wird sich der Beruf stark verändern oder verschwinden? 
 
 - nicht verschwinden, aber zielgenauer machen/ starke Veränderung (KPI: viele Kurven nach oben (ständiges Wachstum), obwohl Prognose nicht gut 
 - neue inhaltlichte Herausforderungen 
 
-9. Ist die Verantwortung in deinem Beruf/allgemein im Institut groß/klein?
+### 9. Ist die Verantwortung in deinem Beruf/allgemein im Institut groß/klein?
 
 - mittel: Ärzte verlassen sich auf die Systeme, die er schafft, obwohl nur Unterstüzungssysteme, (martin muss nicht direkt sagen, was zu tun ist)
 
-10. Wie verlaufen typische Arbeitstage? Eher eintönig oder abwechslungsreich?
+### 10. Wie verlaufen typische Arbeitstage? Eher eintönig oder abwechslungsreich?
 
 - abwechslungsreich (Aufbau gleich, aber Anfordrungen unterschiedlich) 
 - Umstellungen immer wieder auf neue Systeme/ neue Technologien (wenige Programmiersprache zb halten sich jahrzehnte 
 
-11. Genießt du Anerkennung jeglicher Art?
+### 11. Genießt du Anerkennung jeglicher Art?
 
 - viel Anerkennung, andere Atmosphäre in der wissenschaftlichen Welt, als freien Wirtschaft (Weisungsbefugnis, deswegen mehr Anerkennung) 
 - überdurschnittliche Freiheit, welche Aufgaben man übernimmt (in welchen Aufgaben habt ihr Interesse???)
-12. Kannst du dich mit deiner Tätigkeit identifizieren oder gibt es eine Form der Abwertung?
+### 12. Kannst du dich mit deiner Tätigkeit identifizieren oder gibt es eine Form der Abwertung?
 
 - gut identifizieren 
 - weil macht Aufgaben, die sinnvol sind (Fragen der Arbeit interessant) 
-13. Sind die Arbeitskräfte eher ,,Einzelkämpfer'' oder ,,Teamplayer''? 
+### 13. Sind die Arbeitskräfte eher ,,Einzelkämpfer'' oder ,,Teamplayer''? 
 
 - vorteilhafter ein Teamplayer zu sein
 - Einzelkämpfer nicht anerkannt, Meinungen hier anerkannter 
-14. Welche Anforderungen muss du vor allem bewältigen? (Umgang mit Technik, Organisation und Administration?)
+### 14. Welche Anforderungen muss du vor allem bewältigen? (Umgang mit Technik, Organisation und Administration?)
 
 - denken, kritisch hinterfragen, ob das der beste Weg ist, gesunder Menschenverstand
 
 - in einzelnen Fragen Ausbildung und Erfahrung, um Zusammenhänge erkennen zu können 
 - nicht leiden: Achso Ausdruck von nicht drüber nachgedacht 
-15. Kann man im Institut viel Geld verdienen? Wie sieht es mit dem Gehalt aus?
+### 15. Kann man im Institut viel Geld verdienen? Wie sieht es mit dem Gehalt aus?
 -ordentliches Leben 
 - akademische Bildung -> gute Altersversorgung, überdurschnittliches Gehalt, aber nicht millionen
 
-16. Auf wessen Initiative (Geschäftsführer, Betriebsrat?) wurde die Digitalisierung von Arbeit vorangetrieben? Welche Gründe werden dabei angeführt?
+### 16. Auf wessen Initiative (Geschäftsführer, Betriebsrat?) wurde die Digitalisierung von Arbeit vorangetrieben? Welche Gründe werden dabei angeführt?
 
 - vor 50 Jahren gesehen, dass Medizin digitalisiert werden muss  (Erkenntnis)
 z.B.  Barcodes auf Patientenbetten 
 
-18. Gab es um die Einführung digitaler Formen von Arbeit Konflikte zwischen Gewerkschaften und Arbeitgeberverbänden? 
+### 17. Gab es um die Einführung digitaler Formen von Arbeit Konflikte zwischen Gewerkschaften und Arbeitgeberverbänden? 
 
 (Gewerkschaften: Zusammenschluss von Arbeitnehmern, Kampf für ihre Interessen und agiert als Vertretung gegenüber Arbeitgebern/Regierungen; Arbeitgeberverbände: Organisation, welche Interessen in Steuern, Arbeitsbedingungen etc. von Unternehmen und Arbeitgebern vertreten)
 
 - keine Konflikte 
  
-19. Stellt die Digitalisierung in dieser Branche bzw. in diesem Unternehmen eher eine Chance oder eher eine Gefahr dar? 
+### 18. Stellt die Digitalisierung in dieser Branche bzw. in diesem Unternehmen eher eine Chance oder eher eine Gefahr dar? 
 
 - deutlich mehr Chancen
 

@@ -2,7 +2,7 @@
 
 ## Titel
 
-## digitale Konzepte und Computerprogramme im Institut für Medizinische Informatik Göttingen - Entscheidungsunterstützung mittel künstlicher Intelligenz
+## Digitale Konzepte und Computerprogramme im Institut für Medizinische Informatik Göttingen - Entscheidungsunterstützung mittel künstlicher Intelligenz
 
 ***
 

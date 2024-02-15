@@ -41,7 +41,7 @@ Außerdem bietet die Universitätsmedizin Göttingen bestimmte Fortbildungen (z.
 
 ### 7. Werden dort zukünftig Arbeitsplätze geschaffen oder abgebaut? 
 
-- geschaffen, keine Vertrautheit mit digitalen Prozessen, nichtsdestotrotz abgebaut, da Bereich zusammengefasst werden, Fachkräftemangel in Klinikum wird gebremst, zielgruppengenauer -> Ziel: 
+- In der Medizin Informatik werden geschaffen, keine Vertrautheit mit digitalen Prozessen, nichtsdestotrotz abgebaut, da Bereich zusammengefasst werden, Fachkräftemangel in Klinikum wird gebremst, zielgruppengenauer -> Ziel: 
 
 ### 8. Wird sich der Beruf stark verändern oder verschwinden? 
 

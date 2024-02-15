@@ -9,7 +9,7 @@
 
 ### Anforderungsbereich I:
 
-## Welche Konzepte und Computerprogramme werden für die allgemeine Kommunikation und Vorhersage über Krankheiten und Speicherung und Herausgabe aller Daten, im Sinne der Forschung und Versorgung, im Institut verwendet?
+## Welche Konzepte und Computerprogramme werden für die allgemeine Kommunikation, Vorhersage über Krankheiten und Speicherung und Herausgabe aller Daten, im Sinne der Forschung und Versorgung, im Institut verwendet?
 
 Notizen:
 1. Allgemeine Kommunikation

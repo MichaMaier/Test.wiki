@@ -1,16 +1,15 @@
 # Fragen
 
 ### 1. Zu welcher Branche bzw. zu welchem Wirtschaftszweig gehört der Betrieb?
-
-Medizinische Versorgung (Medizin)
+>  Das Institut für Medizin Informatik Göttingen ist in der Medizin-Branche angesiedelt.
 
 ### 2. Ist der Betrieb bedeutsam für die regionale Wirtschaftsstruktur? Wenn ja, wieso genau? 
 
-Schnittstelle zwischen Forschung und Versorgung (kritis -> kritische Infrastruktur, da besonders schützenswert 
+> Es hat einen großen Stellenwert und trägt einen maßgeblichen Anteil zur Wirtschaft in der Region bei, da das Institut die Verbindung/ Schnittstelle zwischen der Forschung und Versorgung ist. Ein anderer Aspekt sind die vielen Arbeitsplätze, die geschaffen werden. Nichtsdestotrotz wird die UMG und damit das Institut als kritische Infrastruktur angesehen, da sie besonders schützenswert ist und in Hinblick auf Datenschutz gewahrt werden muss, was viele Anstrengungen mit sich bringt. 
 
 ### 3. Werden die Dienstleistungen national oder international angeboten
 
-auch internationale Kooperationen (EU-Datenschutzrichtlinie, alles relativ gleich, eher europaweit 
+> Aufgrund von internationalen Kooperationen und einheitlichen EU-Datenschutzrichtlinien ist sie international, aber nur europaweit auf dem Markt aktiv. 
 
 -> Konkurrenzsituation (Marktführer, Schattendasein?)
 

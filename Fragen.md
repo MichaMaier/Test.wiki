@@ -76,19 +76,18 @@ Außerdem bietet die Universitätsmedizin Göttingen bestimmte Fortbildungen (z.
 - in einzelnen Fragen Ausbildung und Erfahrung, um Zusammenhänge erkennen zu können 
 - nicht leiden: Achso Ausdruck von nicht drüber nachgedacht 
 ### 15. Kann man im Institut viel Geld verdienen? Wie sieht es mit dem Gehalt aus?
--ordentliches Leben 
-- akademische Bildung -> gute Altersversorgung, überdurschnittliches Gehalt, aber nicht millionen
+
+> Am Institut für Medizin Informatik kann man mit dem Gehalt ein ordentliches Leben führen, eine gute Altersversorgung haben und mit einer hohen akademischen Bildung auch ein überdurchschnittliches Gehalt verdienen. 
 
 ### 16. Auf wessen Initiative (Geschäftsführer, Betriebsrat?) wurde die Digitalisierung von Arbeit vorangetrieben? Welche Gründe werden dabei angeführt?
 
-- vor 50 Jahren gesehen, dass Medizin digitalisiert werden muss  (Erkenntnis)
-z.B.  Barcodes auf Patientenbetten 
+> Schon vor 50 Jahren hatte man weltweit die Erkenntnis, dass die medizinische Versorgung digitalisiert werden muss. Dies fing mit Barcodes auf Patientenbetten an, damit jeder Arzt wusste, welche Behandlung der jeweilige Patient sich unterziehen lassen muss. 
 
 ### 17. Gab es um die Einführung digitaler Formen von Arbeit Konflikte zwischen Gewerkschaften und Arbeitgeberverbänden? 
 
 (Gewerkschaften: Zusammenschluss von Arbeitnehmern, Kampf für ihre Interessen und agiert als Vertretung gegenüber Arbeitgebern/Regierungen; Arbeitgeberverbände: Organisation, welche Interessen in Steuern, Arbeitsbedingungen etc. von Unternehmen und Arbeitgebern vertreten)
 
-- keine Konflikte 
+> Es keine Konflikte bei  
  
 ### 18. Stellt die Digitalisierung in dieser Branche bzw. in diesem Unternehmen eher eine Chance oder eher eine Gefahr dar? 
 

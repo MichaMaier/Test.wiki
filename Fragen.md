@@ -35,15 +35,11 @@ in suptiler Art gegeneinander gearbeitet, Machtkampf (Fördergelder) , Interesse
 - Studium Physik (Master)
 - Doktor (Promotion) 
 
-### 6. Ist dieser Beruf gesucht?
+### 6. Ist dieser Beruf gesucht? / 7. Werden dort zukünftig Arbeitsplätze geschaffen oder abgebaut? / 8. Wird sich der Beruf stark verändern oder verschwinden? 
 
 - suchen nach Mitarbeitern, Drittmittelförderung?!(BMBF, Institut macht Antrag für Förderungen)
 
-### 7. Werden dort zukünftig Arbeitsplätze geschaffen oder abgebaut? 
-
-> Auf der einen Seite werden dort Arbeitsplätze geschaffen, da die Digitalisierung im Gesundheitswesen mit dem Bedarf nach Medizin Informatikern einher geht, welche sich mit den Informationen und Daten der Medizin beschäftigen. Auf der anderen Seite wird der Fachkräftemangel gebremst, da viele Bereiche in der Forschung und Versorgung zusammengefasst werden und damit zielgerichteter arbeiten können. 
-
-### 8. Wird sich der Beruf stark verändern oder verschwinden? 
+> Auf der einen Seite werden dort Arbeitsplätze geschaffen, da die Digitalisierung im Gesundheitswesen mit dem Bedarf nach Medizin Informatikern einher geht, welche sich mit den Informationen und Daten der Medizin beschäftigen. Auf der anderen Seite wird der Fachkräftemangel gebremst, da viele Bereiche in der Forschung und Versorgung zusammengefasst werden und damit zielgerichteter arbeiten können. Aus diesem Grund wird 
 
 - nicht verschwinden, aber zielgenauer machen/ starke Veränderung (KPI: viele Kurven nach oben (ständiges Wachstum), obwohl Prognose nicht gut 
 - neue inhaltlichte Herausforderungen 

@@ -19,11 +19,11 @@ in suptiler Art gegeneinander gearbeitet, Machtkampf (Fördergelder) , Interesse
 
 ### 4. Gibt es Wege für die Weiterqualifizierung? Wie sehen sie aus?
 
-Mitarbeiter des Instituts für Medizin Informatik können jedes Jahr eine Woche Bildungsurlaub beantragen. 
+> Mitarbeiter des Instituts für Medizin Informatik können jedes Jahr eine Woche Bildungsurlaub beantragen. 
 
-`Internetrecherche:` In dieser Zeit besucht man anerkannte Veranstaltungen für die berufliche Weiterbildung. 
+> `Internetrecherche:` In dieser Zeit besucht man anerkannte Veranstaltungen für die berufliche Weiterbildung. 
 
-Außerdem bietet die Universitätsmedizin Göttingen bestimmte Fortbildungen (z.B. Fortbildung in Beratung oder Sprache) an, welche man in Anspruch nehmen kann.  
+> Außerdem bietet die Universitätsmedizin Göttingen bestimmte Fortbildungen (z.B. Fortbildung in Beratung oder Sprache) an, welche man in Anspruch nehmen kann.  
 
 
 
@@ -41,7 +41,7 @@ Außerdem bietet die Universitätsmedizin Göttingen bestimmte Fortbildungen (z.
 
 ### 7. Werden dort zukünftig Arbeitsplätze geschaffen oder abgebaut? 
 
-- In der Medizin Informatik werden geschaffen, keine Vertrautheit mit digitalen Prozessen, nichtsdestotrotz abgebaut, da Bereich zusammengefasst werden, Fachkräftemangel in Klinikum wird gebremst, zielgruppengenauer -> Ziel: 
+> Auf der einen Seite werden dort Arbeitsplätze geschaffen, da die Digitalisierung im Gesundheitswesen mit dem Bedarf nach Medizin Informatikern einher geht, welche sich mit den Informationen und Daten der Medizin beschäftigen. Auf der anderen Seite wird der Fachkräftemangel gebremst, da viele Bereiche in der Forschung und Versorgung zusammengefasst werden und damit zielgerichteter arbeiten können. 
 
 ### 8. Wird sich der Beruf stark verändern oder verschwinden? 
 
